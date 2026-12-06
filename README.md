@@ -1,20 +1,20 @@
 # Yara Brandão Estética
 
-Site institucional estático para divulgar serviços, preços e contato da profissional de estética Yara.
+Site institucional estático para divulgar serviços, preços e contato da profissional de estética Yara Brandão.
 
 ## Personalizar
 
 - No arquivo `index.html`, altere nome, descrição, serviços, preços, cidade e horários.
-- O WhatsApp já está configurado com o número público do Instagram: `5588999487559`. Confirme antes da publicação caso ele tenha sido atualizado.
-- As imagens são carregadas do Unsplash e podem ser substituídas pelas fotos reais da profissional e dos atendimentos.
+- O WhatsApp está configurado com o número público do Instagram: `5588999487559`. Confirme antes da publicação caso ele tenha sido atualizado.
+- As fotos locais ficam na pasta `assets`. As imagens ilustrativas dos procedimentos podem ser substituídas pelas fotos reais da profissional.
 
 ## Publicar gratuitamente
 
 1. Crie uma conta no GitHub.
-2. Crie um repositório público chamado `yara-estetica`.
-3. Envie os arquivos `index.html`, `styles.css`, `script.js` e `README.md` para o repositório.
-4. Em **Settings > Pages**, selecione a branch principal e a pasta raiz.
-5. O GitHub Pages exibirá o endereço público do site após alguns minutos.
+2. Mantenha o repositório público chamado `yara-estetica`.
+3. Envie os arquivos do projeto para a branch `main`.
+4. Em **Settings > Pages**, selecione `Deploy from a branch`.
+5. Escolha a branch `main` e a pasta `/root`.
 
 ## Prévia local
 
